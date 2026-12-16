@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denis Kononuchenko — AI Engineer | LLM Integration, FastAPI, Azure | Available for hire</title>
+<meta name="description" content="AI Engineer with 7 years of production experience. I ship LLM and RAG-powered features for multi-tenant enterprise SaaS (Python, FastAPI, Azure, Angular/React) — secure by design. Available for new roles.">
+<meta property="og:title" content="Denis Kononuchenko — AI Engineer, available for hire">
+<meta property="og:description" content="I ship LLM-powered features for enterprise SaaS — Python, FastAPI, Azure, Angular/React — secure by design.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Denis Kononuchenko","jobTitle":"AI Engineer","email":"mailto:denys.kononuchenko@web.de","sameAs":["https://www.linkedin.com/in/waridesu"],"knowsAbout":["LLM integration","Python","FastAPI","Azure","Angular","React","TypeScript","DevSecOps"]}
+</script>
+<style>
+:root{
+  --bg:#0b0f14; --bg2:#10161d; --card:#131a22; --line:#1f2a36;
+  --text:#d7e0ea; --muted:#8696a7; --accent:#2ee6a6; --accent2:#5aa9ff; --warn:#ffcc66;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+}
+@media (prefers-color-scheme:light){
+  :root{--bg:#f6f8fa;--bg2:#eef2f6;--card:#fff;--line:#d8e0e8;--text:#1b2631;--muted:#5b6b7b;--accent:#0a8f66;--accent2:#1f6fd1;--warn:#b57600}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--card);padding:8px 12px;z-index:9}
+
+/* availability bar */
+.avail{background:color-mix(in srgb,var(--accent) 14%,var(--bg));border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));font-size:14px;text-align:center;padding:8px 16px}
+.avail i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:8px;animation:pulse 1.6s infinite}
+.avail a{font-weight:600;margin-left:8px}
+
+header{position:sticky;top:0;z-index:5;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:600 15px var(--mono);color:var(--text)}
+.logo b{color:var(--accent)}
+nav{display:flex;align-items:center}
+nav a{color:var(--muted);margin-left:22px;font-size:14px}
+nav a:hover{color:var(--text);text-decoration:none}
+nav a.nb{background:var(--accent);color:#04120d;font-weight:700;padding:7px 14px;border-radius:8px}
+nav a.nb:hover{filter:brightness(1.08)}
+@media(max-width:760px){nav a:not(.nb){display:none}}
+
+.hero{padding:80px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:560px;height:560px;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 18%,transparent),transparent);z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.tag{font:13px var(--mono);color:var(--accent);letter-spacing:.04em}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;margin:12px 0 16px;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.lead{font-size:19px;color:var(--muted);max-width:58ch}
+.lead strong{color:var(--text);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;border:1px solid var(--line);color:var(--text);font-weight:600;font-size:15px}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#04120d}
+.btn.primary:hover{filter:brightness(1.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font:12.5px var(--mono);padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--bg2)}
+.chip.w{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
+@keyframes pulse{50%{opacity:.25}}
+
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+@media(max-width:700px){.proof{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.stat b{display:block;font:700 30px var(--mono);color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+
+.term{background:#070a0e;border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.35);font:13.5px/1.7 var(--mono);color:#cfe0ee;overflow:hidden}
+.term .bar{display:flex;gap:7px;padding:11px 14px;background:#0d131a;border-bottom:1px solid var(--line)}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2a3744}
+.term .bar i:nth-child(1){background:#ff5f56}.term .bar i:nth-child(2){background:#ffbd2e}.term .bar i:nth-child(3){background:#27c93f}
+.term pre{margin:0;padding:16px 18px;white-space:pre-wrap;min-height:290px}
+.term .p{color:#2ee6a6}.term .k{color:#5aa9ff}.term .w{color:#ffcc66}.term .d{color:#6b7b8b}
+.caret{display:inline-block;width:8px;height:15px;background:#2ee6a6;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{font:13px var(--mono);color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+h2{font-size:clamp(26px,4vw,36px);margin:6px 0 10px;letter-spacing:-.01em;line-height:1.2}
+.sub{color:var(--muted);max-width:64ch;margin:0 0 36px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;transition:.2s}
+.card:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));transform:translateY(-2px)}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{font:700 13px var(--mono);color:var(--accent);margin-bottom:10px;display:block}
+
+/* case studies */
+.case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;margin-bottom:18px}
+.case h3{margin:0 0 4px;font-size:20px}
+.case .ctx{font:12.5px var(--mono);color:var(--muted);margin-bottom:16px}
+.pas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:800px){.pas{grid-template-columns:1fr;gap:12px}}
+.pas div b{display:block;font:600 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.pas div p{margin:0;font-size:15px;color:color-mix(in srgb,var(--text) 88%,var(--muted))}
+
+/* DevSecOps path */
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.path{grid-template-columns:1fr}}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.stage.now{border-color:var(--accent)}
+.stage.next{border-style:dashed}
+.stage h3{margin:0 0 4px;font-size:17px}
+.stage .st{font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stage.now .st{color:var(--accent)}
+.stage ul{margin:14px 0 0;padding:0;list-style:none}
+.stage li{padding:5px 0 5px 22px;position:relative;font-size:15px}
+.stage li::before{position:absolute;left:0;font-family:var(--mono)}
+.stage.done li::before,.stage.now li::before{content:"✓";color:var(--accent)}
+.stage.next li::before{content:"›";color:var(--warn)}
+
+.pill.fam{border-style:dashed;color:var(--text)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pill{font:12.5px var(--mono);padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--bg2)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.skills h3{margin:0;font:600 13px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
+
+.tl{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:30px}
+.job::before{content:"";position:absolute;left:-37px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.job.cur::before{background:var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 20%,transparent)}
+.job h3{margin:0;font-size:18px}
+.job h3 small{font:400 14px var(--sans);color:var(--muted)}
+.when{font:13px var(--mono);color:var(--muted);margin:2px 0 8px}
+.job ul{margin:8px 0 10px;padding-left:18px}
+.job li{margin:4px 0;font-size:15px;color:color-mix(in srgb,var(--text) 88%,var(--muted))}
+
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.fit{grid-template-columns:1fr}}
+.fit ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.fit li{margin:5px 0}
+
+.langs{display:flex;gap:12px;flex-wrap:wrap}
+.lang{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:15px}
+.lang b{color:var(--accent)}
+
+.cta-final{text-align:center;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--accent) 8%,transparent))}
+.cta-final .sub{margin-left:auto;margin-right:auto}
+.cta-final .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* mobile sticky CTA */
+.sticky{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:6}
+.sticky a{display:block;text-align:center;background:var(--accent);color:#04120d;font-weight:700;padding:13px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+@media(max-width:760px){.sticky{display:block}}
+
+.rv{opacity:0;transform:translateY(16px);transition:.6s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.avail i,.caret{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="avail"><i></i>Available for new roles — AI Engineer · Full-Stack · DevSecOps-track <a href="mailto:denys.kononuchenko@web.de?subject=Opportunity%20for%20Denis">Let's talk →</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>~/</b>denis<b>_</b>kononuchenko</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#fit">Fit</a>
+      <a href="#devsecops">DevSecOps</a>
+      <a href="#experience">Experience</a>
+      <a class="nb" href="mailto:denys.kononuchenko@web.de?subject=Opportunity%20for%20Denis">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="tag">// ai engineer · llm integration · ai-powered saas</div>
+      <h1>I turn LLM ideas into <span>secure, production-grade</span> features for enterprise SaaS.</h1>
+      <p class="lead">Seven years of shipping software, the last stretch building AI chat and knowledge features for a <strong>multi-tenant platform serving 10+ enterprise customers</strong> — <strong>Python, FastAPI, Azure</strong>, with a TypeScript (Angular/React) frontend. Tests, tenant isolation and CI/CD included, not bolted on.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:denys.kononuchenko@web.de?subject=Opportunity%20for%20Denis">Start a conversation</a>
+        <a class="btn" href="#work">See what I've shipped</a>
+        <a class="btn" href="https://www.linkedin.com/in/waridesu" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="chips">
+        <span class="chip">Remote-experienced</span>
+        <span class="chip">Based in Germany</span>
+        <span class="chip">EN B2 · UA native · DE A2</span>
+        <span class="chip w">Growing into DevSecOps</span>
+      </div>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <pre id="termout"></pre>
+    </div>
+  </div>
+  <div class="wrap rv" style="display:block">
+    <div class="proof">
+      <div class="stat"><b>7</b><span>years shipping production software</span></div>
+      <div class="stat"><b>10+</b><span>enterprise customers on the platform I built for</span></div>
+      <div class="stat"><b>3→1</b><span>chat implementations unified into one architecture</span></div>
+      <div class="stat"><b>2</b><span>frontend ecosystems: Angular &amp; React</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="why">
+  <div class="wrap rv">
+    <div class="eyebrow">why me</div>
+    <h2>An engineer who owns the logic behind AI features — and ships it safely.</h2>
+    <p class="sub">Small teams don't have room for hand-offs. I take the core of an AI feature — retrieval, backend logic, data model — to a tested, deployed, tenant-safe release, and I'm comfortable on the frontend too.</p>
+    <div class="grid">
+      <div class="card"><span class="ico">&gt; ship</span><h3>Backend &amp; AI logic ownership</h3><p>RAG, FastAPI/Pydantic APIs and Cosmos DB data modelling — the core of the AI features, in a lean team of 3–4 developers, working closely with the frontend and refining it where needed.</p></div>
+      <div class="card"><span class="ico">&gt; protect</span><h3>Secure by design</h3><p>Role-based access control and strict per-tenant data isolation built into the backend use cases — the basics enterprise customers actually audit.</p></div>
+      <div class="card"><span class="ico">&gt; trust</span><h3>Tested &amp; automated</h3><p>Unit and integration tests with every feature; Azure Pipelines and Docker CI/CD built together with QA/DevOps; Cypress E2E suites that catch regressions early.</p></div>
+      <div class="card"><span class="ico">&gt; accelerate</span><h3>AI-assisted, human-verified</h3><p>I brought Claude Code into a team's daily workflow for exploration, refactoring and test generation — with review discipline, so speed doesn't cost quality.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap rv">
+    <div class="eyebrow">selected work</div>
+    <h2>Problems I've solved</h2>
+    <p class="sub">Real work, short version. Happy to go deeper in an interview.</p>
+
+    <div class="case">
+      <h3>Enterprise AI chat for a multi-tenant SaaS</h3>
+      <div class="ctx">Trinetix · Dec 2024 – Nov 2026 · FastAPI · Azure Cosmos DB · OpenAI Responses API · Angular/React</div>
+      <div class="pas">
+        <div><b>Problem</b><p>The product needed several AI chat experiences — project overview, a RAG-powered knowledge base, persona chat — for 10+ enterprise customers, each requiring strict data separation.</p></div>
+        <div><b>What I did</b><p>Built the main logic of the AI chat functionality used across the platform's AI pages: retrieval-augmented generation (RAG) on the OpenAI API with vector search, FastAPI use cases and REST endpoints, Cosmos DB for application data, RBAC and tenant isolation. Worked with a frontend colleague on the UI side, and followed up by reviewing and refining the frontend implementation. In an AI-first team I was involved across the lifecycle, including evaluating the effectiveness of the AI features and optimising token usage.</p></div>
+        <div><b>Result</b><p>Three separate chat implementations consolidated into one architecture with a shared use-case layer — less duplication, faster delivery of every later chat feature.</p></div>
+      </div>
+    </div>
+
+    <div class="case">
+      <h3>AngularJS → Angular migration of a live CRM</h3>
+      <div class="ctx">Sombra · May 2021 – Oct 2022 · Angular 8 · AngularJS · RxJS · NgRx</div>
+      <div class="pas">
+        <div><b>Problem</b><p>A production CRM was stuck on a legacy AngularJS codebase, with complex forms and tables and slow load times.</p></div>
+        <div><b>What I did</b><p>Drove the migration to Angular while the product stayed in use, modernising structure and integrating the heavy form and table functionality.</p></div>
+        <div><b>Result</b><p>A modern, maintainable codebase with reduced load times and improved data management across the platform.</p></div>
+      </div>
+    </div>
+
+    <div class="case">
+      <h3>Faster, safer releases for a payments platform</h3>
+      <div class="ctx">secupay AG · Oct 2022 – Sep 2024 · Angular 15 · NgRx · Cypress</div>
+      <div class="pas">
+        <div><b>Problem</b><p>A fintech/payments frontend with slow initial loads and releases that needed more safety nets.</p></div>
+        <div><b>What I did</b><p>Introduced lazy loading and module preloading, refactored legacy modules, and built a comprehensive Cypress end-to-end suite.</p></div>
+        <div><b>Result</b><p>Reduced initial load times and regressions caught before production — more confidence at every release.</p></div>
+      </div>
+    </div>
+
+    <div class="case">
+      <h3>Taking over and modernising a lending platform</h3>
+      <div class="ctx">SOS Credit · Sep 2024 – present · Angular 15 · AngularJS · NgRx · RxJS</div>
+      <div class="pas">
+        <div><b>Problem</b><p>A fintech lending platform on a mixed Angular/AngularJS codebase, with evolving business requirements and a need for sustainable scalability.</p></div>
+        <div><b>What I did</b><p>Took responsibility for the codebase, contributed to structural improvements for consistency, and delivered scalability and usability enhancements, partly informed by customer feedback.</p></div>
+        <div><b>Result</b><p>Improvements were adopted across the platform, supporting maintainability and a more practical day-to-day experience for customers.</p></div>
+      </div>
+    </div>
+
+    <div class="case">
+      <h3>From static PHP pages to a component-based Angular app</h3>
+      <div class="ctx">CitySites Global · Dec 2019 – May 2021 · Angular 8 · RxJS · SCSS</div>
+      <div class="pas">
+        <div><b>Problem</b><p>Websites delivered as static PHP layouts, with limited reusability and room to improve delivery speed.</p></div>
+        <div><b>What I did</b><p>Contributed to migrating the layouts to Angular in close collaboration with design, and developed reusable components and modules.</p></div>
+        <div><b>Result</b><p>A more efficient development workflow through reusable building blocks, and improved load times.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fit">
+  <div class="wrap rv">
+    <div class="eyebrow">the right fit</div>
+    <h2>What I'm looking for</h2>
+    <p class="sub">So we both save time.</p>
+    <div class="fit">
+      <div class="card">
+        <h3>Roles I'm targeting</h3>
+        <ul>
+          <li>AI Engineer / LLM integration (Python, FastAPI)</li>
+          <li>Full-stack engineer on AI-powered SaaS</li>
+          <li>Platform / DevSecOps-leaning engineering roles</li>
+          <li>Remote or hybrid, Germany &amp; EU-friendly teams</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Where I add value fastest</h3>
+        <ul>
+          <li>Teams shipping LLM features to enterprise customers</li>
+          <li>Multi-tenant products where data isolation matters</li>
+          <li>Lean teams that need ownership, not tickets</li>
+          <li>Companies that want security built into delivery</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="devsecops">
+  <div class="wrap rv">
+    <div class="eyebrow">direction</div>
+    <h2>Building towards DevSecOps — deliberately</h2>
+    <p class="sub">I don't hold the official DevSecOps title yet, and I'm open about that. I'm steering there on purpose, from a base of security-relevant work I already do every day.</p>
+    <div class="path">
+      <div class="stage done">
+        <div class="st">Foundation · in my daily work</div>
+        <h3>Already doing</h3>
+        <ul>
+          <li>CI/CD with Azure Pipelines &amp; GitHub Actions</li>
+          <li>Docker-based builds and deployments</li>
+          <li>RBAC and per-tenant data isolation</li>
+          <li>OAuth and authentication flows</li>
+          <li>Automated unit, integration &amp; E2E tests</li>
+          <li>Review discipline for AI-generated code</li>
+        </ul>
+      </div>
+      <div class="stage now">
+        <div class="st">Now · in progress</div>
+        <h3>Shifting focus</h3>
+        <ul>
+          <li>Treating the pipeline as part of the product</li>
+          <li>Backend and cloud depth: Python, FastAPI, Azure</li>
+          <li>First hands-on exposure to Kubernetes, Terraform and SAST/DAST — now deepening it</li>
+          <li>Reading code the way an attacker would</li>
+          <li>Securing LLM features: data leakage, prompt injection</li>
+        </ul>
+      </div>
+      <div class="stage next">
+        <div class="st">Next · target</div>
+        <h3>Where I'm heading</h3>
+        <ul>
+          <li>SAST / DAST, dependency &amp; secret scanning in CI</li>
+          <li>Container and image security</li>
+          <li>Infrastructure as Code, policy as code</li>
+          <li>Kubernetes and cloud security baselines</li>
+          <li>Threat modelling and OWASP practices</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap rv">
+    <div class="eyebrow">toolbox</div>
+    <h2>Skills</h2>
+    <p class="sub">What I use today.</p>
+    <div class="skills">
+      <div class="card"><h3>AI &amp; LLM</h3><div class="pills"><span class="pill">OpenAI Responses API</span><span class="pill">LLM integration</span><span class="pill">RAG</span><span class="pill">Vector search</span><span class="pill">LLM evaluation</span><span class="pill">Token optimisation</span><span class="pill">AI chat features</span><span class="pill">Claude Code</span></div></div>
+      <div class="card"><h3>Backend</h3><div class="pills"><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">Pydantic</span><span class="pill">REST design</span><span class="pill">NestJS</span><span class="pill">Node.js</span></div></div>
+      <div class="card"><h3>Cloud &amp; DevOps</h3><div class="pills"><span class="pill">Azure</span><span class="pill">Cosmos DB</span><span class="pill">Blob Storage</span><span class="pill">Azure Pipelines</span><span class="pill">GitHub Actions</span><span class="pill">Docker</span><span class="pill">PostgreSQL</span></div></div>
+      <div class="card"><h3>Security-relevant</h3><div class="pills"><span class="pill">RBAC</span><span class="pill">Multi-tenancy</span><span class="pill">Tenant isolation</span><span class="pill">OAuth</span><span class="pill">Secure API design</span></div></div>
+      <div class="card"><h3>Frontend</h3><div class="pills"><span class="pill">TypeScript</span><span class="pill">Angular 8–21</span><span class="pill">React 18</span><span class="pill">RxJS</span><span class="pill">NgRx</span><span class="pill">Redux</span><span class="pill">Tailwind</span></div></div>
+      <div class="card"><h3>Familiar with <span style="font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)">· hands-on exposure, growing</span></h3><div class="pills"><span class="pill fam">AI agents &amp; tool calling</span><span class="pill fam">LangChain / LangGraph</span><span class="pill fam">Azure OpenAI</span><span class="pill fam">Azure AI Search</span><span class="pill fam">Kubernetes</span><span class="pill fam">Terraform</span><span class="pill fam">SAST / DAST</span></div></div>
+      <div class="card"><h3>Testing</h3><div class="pills"><span class="pill">Cypress</span><span class="pill">Jasmine</span><span class="pill">Karma</span><span class="pill">Unit &amp; integration</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap rv">
+    <div class="eyebrow">track record</div>
+    <h2>Experience</h2>
+    <p class="sub">Seven years, five teams, one habit: leave the codebase safer, faster and better tested than I found it.</p>
+    <div class="tl">
+      <div class="job cur">
+        <h3>Angular Developer <small>· SOS Credit · contract, remote</small></h3>
+        <div class="when">Sep 2024 – present · Fintech / lending</div>
+        <ul>
+          <li>Took ownership of the Angular/AngularJS codebase of a lending platform; structural improvements adopted platform-wide.</li>
+          <li>Shipped scalability and usability features driven by business needs and customer feedback.</li>
+        </ul>
+        <div class="pills"><span class="pill">Angular 15</span><span class="pill">NgRx</span><span class="pill">RxJS</span></div>
+      </div>
+      <div class="job">
+        <h3>Full Stack Engineer <small>· Trinetix · remote</small></h3>
+        <div class="when">Dec 2024 – Nov 2026 · Enterprise AI SaaS</div>
+        <ul>
+          <li>Owned most of the backend and AI logic of features on a multi-tenant platform with 10+ enterprise customers, in a team of 3–4; collaborated with a frontend colleague on the UI and reviewed and refined the frontend code.</li>
+          <li>Built the AI chat functionality across the platform's AI pages on the OpenAI Responses API, including a RAG knowledge-base chat with vector search; Cosmos DB for application data. Unified three chat implementations into one.</li>
+          <li>Worked AI-first across the full LLM-feature lifecycle: evaluated feature effectiveness and optimised token usage.</li>
+          <li>Enforced RBAC and tenant isolation; built CI/CD with Azure Pipelines and Docker alongside QA/DevOps.</li>
+          <li>Introduced Claude Code with a review-first workflow.</li>
+        </ul>
+        <div class="pills"><span class="pill">FastAPI</span><span class="pill">Azure</span><span class="pill">OpenAI</span><span class="pill">Angular</span><span class="pill">React</span><span class="pill">Docker</span></div>
+      </div>
+      <div class="job">
+        <h3>Angular Developer <small>· secupay AG</small></h3>
+        <div class="when">Oct 2022 – Sep 2024 · Fintech / payments</div>
+        <ul>
+          <li>Cut initial load times with lazy loading and preloading; built a Cypress E2E suite that caught regressions before production.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Angular Developer <small>· Sombra</small></h3>
+        <div class="when">May 2021 – Oct 2022 · CRM</div>
+        <ul>
+          <li>Drove the AngularJS → Angular migration of a production CRM; reduced load times, improved data handling.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Angular Developer <small>· CitySites Global</small></h3>
+        <div class="when">Dec 2019 – May 2021 · Web / CMS</div>
+        <ul>
+          <li>Migrated static PHP layouts to Angular with designers; built reusable components that sped up the team.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:34px">
+      <h3>Side project — Chapter, a social network for book lovers</h3>
+      <p>Backend REST API in a five-developer team: posts, comments, likes, follows, bookshelves; email and Google OAuth, Swagger docs, Docker, GitHub Actions CI/CD.</p>
+      <div class="pills"><span class="pill">NestJS</span><span class="pill">TypeScript</span><span class="pill">PostgreSQL / TypeORM</span><span class="pill">Docker</span><span class="pill">OAuth</span><span class="pill">GitHub Actions</span></div>
+    </div>
+
+    <div class="langs" style="margin-top:20px">
+      <div class="lang"><b>Ukrainian</b> · native</div>
+      <div class="lang"><b>English</b> · B2</div>
+      <div class="lang"><b>German</b> · A2, learning</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="cta-final">
+  <div class="wrap rv">
+    <div class="eyebrow">next step</div>
+    <h2>Hiring for AI, full-stack or a security-minded platform role?</h2>
+    <p class="sub">Send me a short note about the team and the problem. I reply fast, and I'm ready to start a conversation now.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:denys.kononuchenko@web.de?subject=Opportunity%20for%20Denis">denys.kononuchenko@web.de</a>
+      <a class="btn" href="https://www.linkedin.com/in/waridesu" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Denis Kononuchenko</span>
+    <span>Built by hand · no trackers, no cookies</span>
+  </div>
+</footer>
+
+<div class="sticky"><a href="mailto:denys.kononuchenko@web.de?subject=Opportunity%20for%20Denis">Hire Denis — get in touch</a></div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.08});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+const out = document.getElementById('termout');
+const lines = [
+  '<span class="p">$</span> whoami',
+  'denis — ai engineer',
+  '<span class="p">$</span> cat stack.txt',
+  '<span class="k">llm · rag · openai · python · fastapi</span>',
+  '<span class="k">azure · docker · typescript · angular · react</span>',
+  '<span class="p">$</span> ./ship --check',
+  '<span class="d">[</span><span class="p">ok</span><span class="d">]</span> tests written with the feature',
+  '<span class="d">[</span><span class="p">ok</span><span class="d">]</span> llm eval + token budget',
+  '<span class="d">[</span><span class="p">ok</span><span class="d">]</span> rbac + tenant isolation',
+  '<span class="d">[</span><span class="p">ok</span><span class="d">]</span> ci/cd + containers',
+  '<span class="d">[</span><span class="w">..</span><span class="d">]</span> devsecops   <span class="w">in progress</span>',
+  '<span class="p">$</span> status --available',
+  '<span class="p">open to work</span> <span class="caret"></span>'
+];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) { out.innerHTML = lines.join('\n'); }
+else { let i = 0; (function step(){ if (i < lines.length) { out.innerHTML = lines.slice(0, ++i).join('\n'); setTimeout(step, i % 3 === 1 ? 600 : 300); } })(); }
+</script>
+</body>
+</html>
